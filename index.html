@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Council for Homoeopathy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+        
+        .header {
+            padding: 20px 40px 0px 40px;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0px;
+        }
+        
+        .header-left{
+            display: flex;
+            align-items: center;
+            /* gap: 10px; */
+            margin-left: 60px;
+        }
+         .header-right{
+
+            display: flex;
+            align-items: center;
+            margin-right: 40px;
+        } 
+        
+        .logo {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background-color: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 12px;
+            text-align: center;
+            border: 2px solid #ddd;
+        }
+        
+        .logo-right {
+            width: 80px;
+            height: 80px;
+            background-color: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 12px;
+            text-align: center;
+            border: 2px solid #ddd;
+            position: relative;
+        }
+        
+        .logo-right::before {
+            content: "★";
+            position: absolute;
+            top: -10px;
+            font-size: 20px;
+            color: #333;
+        }
+        
+        .logo-text {
+            color: #2d5016;
+            font-weight: bold;
+        }
+        
+        .logo-text h2 {
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+        
+        .logo-text p {
+            font-size: 14px;
+            color: #2d5016;
+        }
+        
+        .header-links {
+            /* text-align: center; */
+            text-indent: 50px;
+            padding: 0px 0;
+            margin-top: -10px;
+        }
+        
+        .header-links a {
+            color: #0066cc;
+            text-decoration: none;
+            font-size: 14px;
+            margin: 0 20px;
+            transition: text-decoration 0.3s;
+        }
+        
+        .header-links a:hover {
+            text-decoration: underline;
+        }
+        
+        /* Navigation Bar */
+        .navbar {
+            background-color: #3b47f3;
+            padding: 0;
+            width: 1155px;
+            margin-left: 100px;
+            margin-top: 0;
+            height: 60px;
+            font-size: 200px;
+        }
+        
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .navbar li {
+            position: relative;
+        }
+        
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            display: block;
+            font-size: 14px;
+            transition: background-color 0.3s;
+        }
+        
+        .navbar a:hover {
+            background-color: #1a3009;
+        }
+        
+        /* Main Content */
+        .main-container {
+            display: flex;
+            max-width: 1200px;
+            margin: 20px auto;
+            gap: 20px;
+            padding: 0 20px;
+        }
+        
+        .content {
+            flex: 2;
+        }
+        
+        .sidebar {
+            flex: 1;
+        }
+        
+        .banner {
+            width: 100%;
+            height: 300px;
+            background-color: #f0f0f0;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            font-size: 18px;
+            border: 1px solid #ddd;
+        }
+        
+        .news-section {
+            background-color: #f9f9f9;
+            border: 1px solid #e0e0e0;
+            padding: 15px;
+        }
+        
+        .news-section h3 {
+            color: #2d5016;
+            margin-bottom: 15px;
+            font-size: 18px;
+            border-bottom: 2px solid #2d5016;
+            padding-bottom: 5px;
+        }
+        
+        .news-item {
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        .news-item:last-child {
+            border-bottom: none;
+        }
+        
+        .news-item h4 {
+            color: #333;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+        
+        .news-item p {
+            color: #666;
+            font-size: 12px;
+            line-height: 1.4;
+        }
+        
+        .news-date {
+            color: #999;
+            font-size: 11px;
+            margin-top: 5px;
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .header-left, .header-right {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .header-links a {
+                display: block;
+                margin: 10px 0;
+            }
+            
+            .navbar ul {
+                flex-direction: column;
+            }
+            
+            .main-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="header-left">
+              <div>
+                <img src="n.c.h..png">
+              </div>
+
+
+                <!-- <div class="logo">
+                    NCH<br>LOGO
+                </div>
+                <div class="logo-text">
+                    <h2>NATIONAL COUNCIL FOR HOMOEOPATHY</h2>
+                    <p>GOVT OF PAKISTAN</p>
+                </div> -->
+            </div>
+            
+            <div class="header-right">
+               <div>
+                <img src="ministry homeopathy.jpg">
+               </div>
+
+                <!-- <div class="logo-right">
+                    CREST<br>LOGO
+                </div>
+                <div class="logo-text">
+                    <h2>MINISTRY OF NATIONAL HEALTH SERVICES<br>REGULATIONS & COORDINATION</h2>
+                    <p>GOVT OF PAKISTAN</p>
+                </div> -->
+            </div>
+        </div>
+        
+        <div class="header-links">
+            <a href="#">Click here to search your details in our database using registration number.</a>
+            <a href="#">Click here Alert for Homoeopathic Doctors.</a>
+        </div>
+    </header>
+    
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Council</a></li>
+            <li><a href="#">Acts & Rules</a></li>
+            <li><a href="#">Registration</a></li>
+            <li><a href="#">Colleges</a></li>
+            <li><a href="#">Downloads</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+    </nav>
+    
+    <!-- Main Content -->
+    <div class="main-container">
+        <div class="content">
+            <div class="banner">
+                <img src="nch.jpg" height="100%" width="200%">
+                <!-- Banner Image Placeholder -->
+            </div>
+            <!-- Main content area -->
+        </div>
+        
+        <div class="sidebar">
+            <div class="news-section">
+                <h3>News & Updates</h3>
+                <div class="news-item">
+                    <h4>Registration Deadline Extended</h4>
+                    <p>The deadline for homoeopathic practitioners registration has been extended until December 31, 2024.</p>
+                    <div class="news-date">Posted: November 15, 2024</div>
+                </div>
+                <div class="news-item">
+                    <h4>New Curriculum Announced</h4>
+                    <p>The National Council for Homoeopathy has announced updated curriculum for DHMS and BHMS programs.</p>
+                    <div class="news-date">Posted: November 10, 2024</div>
+                </div>
+                <div class="news-item">
+                    <h4>Annual Examination Schedule</h4>
+                    <p>The examination schedule for the academic year 2024-2025 has been published.</p>
+                    <div class="news-date">Posted: November 5, 2024</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
